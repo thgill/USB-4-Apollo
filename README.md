@@ -26,7 +26,7 @@ USB4Apollo sits in the middle:
 | [Adafruit Feather RP2040 with USB Type A Host](https://www.adafruit.com/product/5723) (product 5723) | The only supported board. Other RP2040 boards won't work with this firmware. |
 | Male USB-C to Male USB-A cable | Feather to the V4 |
 | A USB gamepad | See [Controllers](#controllers) |
-| Case (optional) | 3D-printable case: **[link to case files]** |
+| Case (optional) | See [3D-printable case](#3d-printable-case) |
 
 ## Installing the firmware
 
@@ -101,6 +101,14 @@ USB4Apollo supports the wired USB controllers that JoypadOS supports, including 
 - Some controllers draw more power than the Feather can supply, such as ones with strong rumble or lots of lighting.
 
 If a controller isn't detected or some buttons are wrong, please [open an issue](../../issues) with the controller's name and its USB VID:PID. On a Mac you can find these in **System Information → USB. On Windows, open Device Manager, right-click the controller (under Human Interface Devices), choose Properties → Details, and set Property to Hardware Ids: the top line shows VID_xxxx&PID_xxxx.**.
+
+## 3D Printable Case
+
+I have also designed and provided a 3d printable case for the Adafruit Feather to protect it from accidental shock and damage. It's a 2 piece snap together design. The adafruit sits down into the the bottom half and the top snaps on. Visible through the top is the controller connectivity LED. Also the boot button is pressable as there is a flexible button press lever integrated into it. 
+
+The case has a bottom shell piece and 2 different top pieces: A single color option and one with a multicolor if you want the USB4APOLLO logo in color. For the multicolor top shell piece, use the "Split to Objects" feature in your slicer and then assign a color to each letter. 
+
+All 3 STLs (bottom and both top pieces are here in the Repo. 
 
 
 
