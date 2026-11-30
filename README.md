@@ -1,5 +1,8 @@
 # USB4Apollo
 
+![USB4Apollo logo](./images/usb4apollo_1.png)
+
+
 **Use almost any USB gamepad on the Apollo Vampire V4 Standalone, A6000 and V4 based accelerators (Firebird, Icedrake, Manticore, Salamander and Phoenix).**
 
 USB4Apollo is free firmware for the [Adafruit Feather RP2040 with USB Type A Host](https://www.adafruit.com/product/5723). Plug your controller into the Feather, plug the Feather into the V4, and the V4 sees a standard ApolloJoypad.
